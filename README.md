@@ -2,8 +2,6 @@
 
 Provide access S4 buckets via a Cloudflare Worker, so that objects in the bucket may only be publicly accessed via S4. 
 
-[`index.js`](https://github.com/obezuk/worker-signed-s3-template/blob/master/index.js) is the content of the Workers script.
-
 ## Prerequisites
 
 Make sure you have Git and Node.js installed before proceeding.
