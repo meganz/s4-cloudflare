@@ -24,18 +24,18 @@ npm install
 
 ## Worker Configuration
 
-AWS_ACCESS_KEY_ID = "your S4 access key id"
-AWS_SECRET_ACCESS_KEY = "your S4 secret access key"
-AWS_DEFAULT_REGION = "Prefered Region" # By default g"
-AWS_S3_BUCKET = "YOUR-BUCKET"
+AWS_ACCESS_KEY_ID = "your S4 access key id".
+AWS_SECRET_ACCESS_KEY = "your S4 secret access key".
+AWS_DEFAULT_REGION = "Prefered Region" # By default g".
+AWS_S3_BUCKET = "YOUR-BUCKET".
 routes = [
   { pattern = "YOUR-CUSTOM-DOMAIN", custom_domain = true }
-]
+].
 
 #### Optional configs
 
-if you want to allow clients to list objects, otherwise false
-ALLOW_LIST_BUCKET = "true"
+if you want to allow clients to list objects, otherwise false.
+ALLOW_LIST_BUCKET = "true".
 
 ## Deploy
 
