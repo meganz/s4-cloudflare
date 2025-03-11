@@ -1,4 +1,4 @@
-# Cloudflare Worker for Backblaze B2
+# Cloudflare Worker for MEGA S4
 
 Provide access S4 buckets via a Cloudflare Worker, so that objects in the bucket may only be publicly accessed via S4. 
 
