@@ -45,7 +45,7 @@ async function handleRequest(request) {
             statusText: "Not Found"
         });
     }
-    url.hostname = `${AWS_S3_BUCKET}.s3.${AWS_DEFAULT_REGION}.s4.mega.io`;
+    url.hostname = `${AWS_S3_BUCKET}.s3.${AWS_DEFAULT_REGION}.megas4.com`;
     var signedRequest = await aws.sign(url);
     console.log("Signed Request URL:", signedRequest.url);
     console.log("Hostname: ", signedRequest.hostname)

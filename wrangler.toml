@@ -12,7 +12,7 @@ main= "index.js"
 [vars]
 AWS_ACCESS_KEY_ID = "your S4 access key id"
 AWS_SECRET_ACCESS_KEY = "your S4 secret access key"
-AWS_DEFAULT_REGION = "g"
+AWS_DEFAULT_REGION = "eu-amsterdam"
 AWS_S3_BUCKET = "YOUR-BUCKET"
 #if you want to allow clients to list objects, otherwise false
 ALLOW_LIST_BUCKET = "true"
