@@ -11,10 +11,10 @@
   "author": "{{ authors }}",
   "license": "MIT",
   "devDependencies": {
-    "prettier": "^3.5.3"
+    "prettier": "^3.5.3",
+    "wrangler": "^4.118.0"
   },
   "dependencies": {
-    "aws4fetch": "^1.0.20",
-    "wrangler": "^4.86.0"
+    "aws4fetch": "^1.0.20"
   }
 }
